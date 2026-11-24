@@ -49,7 +49,7 @@ see Toolbox [installation](https://github.com/spine-tools/Spine-Toolbox?tab=read
 
 ### Development snapshots
 Weekly snapshots of what the future may look like. Possibly buggy. You need a GitHub account to download these.
-- [Spine-Toolbox-win-0.10.12.dev4+g9a0780a0d.zip](https://github.com/spine-tools/Spine-Toolbox/actions/runs/44149409054/artifacts/14359352231) (2026-11-17)
+- [Spine-Toolbox-win-0.10.12.dev4+g9a0780a0d.zip](https://github.com/spine-tools/Spine-Toolbox/actions/runs/45477875328/artifacts/14960909388) (2026-11-24)
 - [Spine-Toolbox-win-0.10.11.dev44+g8e82e72bd.zip](https://github.com/spine-tools/Spine-Toolbox/actions/runs/42860868170/artifacts/13786961102) (2026-11-10)
 - [Spine-Toolbox-win-0.10.11.dev36+gac5fe26ce.zip](https://github.com/spine-tools/Spine-Toolbox/actions/runs/41680569492/artifacts/13254336266) (2026-11-03)
 - [Spine-Toolbox-win-0.10.11.dev26+g6fded01e8.zip](https://github.com/spine-tools/Spine-Toolbox/actions/runs/40530255246/artifacts/12745988867) (2026-10-27)
