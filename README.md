@@ -1,4 +1,3 @@
-
 Downloads
 =========
 
@@ -49,6 +48,7 @@ see Toolbox [installation](https://github.com/spine-tools/Spine-Toolbox?tab=read
 
 ### Development snapshots
 Weekly snapshots of what the future may look like. Possibly buggy. You need a GitHub account to download these.
+- [Spine-Toolbox-win-0.10.12.dev24+gcaa165b4f.zip](https://github.com/spine-tools/Spine-Toolbox/actions/runs/49717379537/artifacts/16963751283) (2026-12-16)
 - [Spine-Toolbox-win-0.10.12.dev5+g298640eae.zip](https://github.com/spine-tools/Spine-Toolbox/actions/runs/48164598018/artifacts/16219729358) (2026-12-08)
 - [Spine-Toolbox-win-0.10.12.dev4+g9a0780a0d.zip](https://github.com/spine-tools/Spine-Toolbox/actions/runs/46828591780/artifacts/15580396722) (2026-12-02)
 - [Spine-Toolbox-win-0.10.11.dev44+g8e82e72bd.zip](https://github.com/spine-tools/Spine-Toolbox/actions/runs/42860868170/artifacts/13786961102) (2026-11-10)
